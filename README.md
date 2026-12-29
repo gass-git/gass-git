@@ -1,5 +1,5 @@
-writing code has never been more enjoyable 🛠️🕹️
+"Writing code has never been more enjoyable" - Me 😐✌️
 
-[the foolishness of "natural language programming" - Edsger W. Dijkstra](https://www.cs.utexas.edu/~EWD/transcriptions/EWD06xx/EWD667.html?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=chatgpt.com)
+[The foolishness of "natural language programming" - Edsger W. Dijkstra](https://www.cs.utexas.edu/~EWD/ewd06xx/EWD667.PDF)
 
-[projects promoting programming in "natural language" are intrinsically doomed to fail - Bjarne Stroustrup](https://www.cs.virginia.edu/~evans/cs655/readings/ewd498.html?utm_source=chatgpt.com)
+[Projects promoting programming in "natural language" are intrinsically doomed to fail - Bjarne Stroustrup](https://www.cs.utexas.edu/~EWD/ewd04xx/EWD498.PDF)
